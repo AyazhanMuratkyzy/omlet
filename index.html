@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Omelette</title>
+    <style>
+        body {
+            background-color: rgb(255, 240, 211);
+        }
+
+        .recipe {
+            width: 630px;
+            height: 1680px;
+            border-radius: 20px;
+            background-color: white;
+            margin: 50px auto;
+            padding: 20px;
+            text-align: start;
+        }
+
+        .recipe img {
+            width: 100%;
+            height: 380px;
+            border-radius: 20px;
+            object-fit: cover;
+        }
+
+        .recipe h1 {
+            font-family: 'Times New Roman', Times, serif;
+            color: rgb(39, 39, 39);
+            padding-left: 15px;
+        }
+
+        .recipe p {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 15px;
+            color: rgb(107, 107, 107);
+            padding-left: 15px;
+        }
+
+        .preparation {
+            background-color: hsl(330, 100%, 98%);
+            border-radius: 20px;
+            padding: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+            margin-top: 20px;
+        }
+
+        .preparation h3 {
+            color: hsl(332, 51%, 32%);
+            padding-left: 20px;
+        }
+
+        .pre-text {
+            color: rgb(68, 68, 68);
+            font-size: 14px;
+            line-height: 23px;
+            letter-spacing: 1px;
+        }
+
+        .pre-bold {
+            font-weight: bold;
+        }
+
+        .ingredients {
+            padding: 20px;
+            font-family: 'Times New Roman', Times, serif;
+            border-bottom: 1px solid rgb(209, 209, 209);
+        }
+
+        .ingredients h3 {
+            color: rgb(110, 36, 36);
+            font-size: x-large;
+        }
+
+        .ingredients-text {
+            color: rgb(107, 107, 107);
+            line-height: 23px;
+            letter-spacing: 0.1px;
+        }
+
+        .instructions {
+            padding: 20px;
+            font-family: 'Times New Roman', Times, serif;
+            border-bottom: 1px solid rgb(209, 209, 209);
+        }
+
+        .instructions h3 {
+            color: rgb(110, 36, 36);
+            font-size: x-large;
+        }
+
+        .int-text {
+            font-weight: bold;
+        }
+
+        .instructions-text {
+            color: rgb(77, 71, 49);
+            line-height: 25px;
+            letter-spacing: 0.1px;
+        }
+
+        .Nutrition {
+            padding: 15px 20px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .Nutrition h3 {
+            color: hsl(14, 45%, 36%);
+            font-size: x-large;
+        }
+
+        .Nutrition table {
+            font-size: 15px;
+            width: 100%;
+            line-height: 40px;
+            font-family: Arial, Helvetica, sans-serif;
+            border-collapse: collapse;
+        }
+
+        table,
+        tr,
+        td {
+            border-bottom: 1px solid rgb(238, 238, 238);
+        }
+
+        .first-column {
+            color: hsl(14, 45%, 36%);
+        }
+
+        .second-column {
+            color: hsl(14, 45%, 36%);
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="recipe">
+        <img src="omlette1.jpeg" alt="omlette">
+        <h1>Simple Omelette Recipe</h1>
+        <p>An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs <br>cooked to
+            perfection, optionally filled with your choice of cheese, vegetables, or meats.</p>
+
+        <div class="preparation">
+            <h3>Preparation time</h3>
+            <ul class="pre-text">
+                <li><span class="pre-bold">Total:</span> Approximately 10 minutes</li>
+                <li><span class="pre-bold">Preparation:</span> 5 minutes</li>
+                <li><span class="pre-bold">Cooking:</span> 5 minutes</li>
+            </ul>
+        </div>
+
+        <div class="ingredients">
+            <h3>Ingredients</h3>
+            <ul class="ingredients-text">
+                <li>2-3 large eggs</li>
+                <li>Salt, to taste</li>
+                <li>Pepper, to taste</li>
+                <li>1 tablespoon of butter or oil</li>
+                <li>Optional fillings: cheese, diced vegetables, cooked meats, herbs</li>
+            </ul>
+        </div>
+
+        <div class="instructions">
+            <h3>Instructions</h3>
+            <ol class="instructions-text">
+                <li><strong class="int-text">Beat the eggs:</strong> In a bowl, beat the eggs with a pinch of salt and
+                    pepper until they are <br> well mixed. You can add a tablespoon of water or milk for a fluffier
+                    texture.</li>
+                <li><strong class="int-text">Heat the pan:</strong> Place a non-stick frying pan over medium heat and
+                    add butter or oil.</li>
+                <li><strong class="int-text">Cook the omelette:</strong> Once the butter is melted and bubbling, pour in
+                    the eggs. Tilt the pan to ensure the eggs evenly coat the surface.</li>
+                <li><strong class="int-text">Add fillings (optional):</strong> When the eggs begin to set at the edges
+                    but are still slightly <br>runny in the middle, sprinkle your chosen fillings over one half of the
+                    omelette.</li>
+                <li><strong class="int-text">Fold and serve:</strong> As the omelette continues to cook, carefully lift
+                    one edge and fold it over the fillings. Let it cook for another minute, then slide it onto a plate.
+                </li>
+                <li><strong class="int-text">Enjoy:</strong> Serve hot, with additional salt and pepper if needed.</li>
+            </ol>
+        </div>
+
+        <div class="Nutrition">
+            <h3>Nutrition</h3>
+            <p>The table below shows nutritional values per serving without the additional fillings.</p>
+
+            <table>
+                <tr>
+                    <td class="first-column">Calories</td>
+                    <td class="second-column">277kcal</td>
+                </tr>
+                <tr>
+                    <td class="first-column">Carbs</td>
+                    <td class="second-column">0g</td>
+                </tr>
+                <tr>
+                    <td class="first-column">Protein</td>
+                    <td class="second-column">20g</td>
+                </tr>
+                <tr>
+                    <td class="first-column">Fat</td>
+                    <td class="second-column">22g</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</body>
+
+</html>
